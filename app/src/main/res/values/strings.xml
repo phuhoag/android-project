@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name">ecommecer-project</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="or">OR</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="register">Register</string>
+    
+    <!-- Register Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account?</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_empty_email">Email is required</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_empty_password">Password is required</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="error_empty_name">Name is required</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    
+    <!-- Success Messages -->
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
+    
+    <!-- Error Messages -->
+    <string name="login_failed">Login failed. Please check your credentials</string>
+    <string name="network_error">Network error. Please check your connection</string>
+    <string name="server_error">Server error. Please try again later</string>
+
+    <!-- LUXE Home Screen -->
+    <string name="luxe_brand">LUXE</string>
+    <string name="hero_title">Fall/Winter 2024</string>
+    <string name="hero_subtitle">Sustainable Luxury</string>
+    <string name="hero_description">Discover our curated collection of timeless pieces, crafted with care for the modern conscious consumer.</string>
+    <string name="btn_shop_collection">Shop the Collection</string>
+    
+    <!-- Categories -->
+    <string name="categories_title">Shop by Category</string>
+    <string name="category_new">New</string>
+    <string name="category_dresses">Dresses</string>
+    <string name="category_outerwear">Outerwear</string>
+    <string name="category_shoes">Shoes</string>
+    <string name="category_bags">Bags</string>
+    
+    <!-- Products -->
+    <string name="trending_now">Trending Now</string>
+    <string name="view_all">View All</string>
+    
+    <!-- Editorial -->
+    <string name="editorial_title">The Art of Slow Fashion</string>
+    <string name="editorial_description">Explore our commitment to sustainable craftsmanship and timeless design in our latest journal entry.</string>
+    <string name="read_story">Read the Story</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Content Descriptions -->
+    <string name="menu">Menu</string>
+    <string name="shopping_bag">Shopping Bag</string>
+    <string name="hero_image_desc">Hero Banner Image</string>
+    <string name="category_image">Category Image</string>
+    <string name="product_image">Product Image</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="arrow_forward">Arrow Forward</string>
+    
+    <!-- UI Labels -->
+    <string name="app_name_luxe">LUXE</string>
+    <string name="new_season_2024">New Season 2024</string>
+    <string name="shop_collection">Shop Collection</string>
+    <string name="sustainable_luxury">Sustainable Luxury</string>
+    <string name="sustainable_desc">Timeless elegance meets conscious craftsmanship</string>
+    <string name="read_the_story">Read the Story</string>
+    <string name="category_name">Category</string>
+    <string name="product_brand">Brand</string>
+    <string name="product_name">Product Name</string>
+    <string name="product_price">$0.00</string>
+    
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="collections">Collections</string>
+    <string name="favorites">Favorites</string>
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+    
+    <!-- Search Screen -->
+    <string name="search_hint">Search products...</string>
+    <string name="clear_search">Clear Search</string>
+    <string name="recent_searches">Recent Searches</string>
+    <string name="popular_searches">Popular Searches</string>
+    <string name="clear_all">Clear All</string>
+    <string name="no_results">No results found</string>
+    <string name="no_results_desc">Try searching with different keywords</string>
+    <string name="results_found">%d results found</string>
+    
+    <!-- Collections Screen -->
+    <string name="collections_title">Collections</string>
+    <string name="collection_image">Collection Image</string>
+    <string name="products_count">%d Products</string>
+    <string name="summer_collections">Summer Collections</string>
+    <string name="winter_essentials">Winter Essentials</string>
+    <string name="spring_arrivals">Spring Arrivals</string>
+    <string name="autumn_trends">Autumn Trends</string>
+    <string name="premium_selection">Premium Selection</string>
+    <string name="best_sellers">Best Sellers</string>
+    
+    <!-- Filter Categories -->
+    <string name="filter">Filter</string>
+    <string name="tops">Tops</string>
+    <string name="bottoms">Bottoms</string>
+    <string name="dresses">Dresses</string>
+    <string name="accessories">Accessories</string>
+    
+    <!-- Profile Screen -->
+    <string name="my_profile">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="account_info">Account Information</string>
+    <string name="orders">Orders</string>
+    <string name="my_orders">My Orders</string>
+    <string name="addresses">Addresses</string>
+    <string name="my_addresses">My Addresses</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Language</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="about">About</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="logout">Logout</string>
+    <string name="logout_message">Are you sure you want to logout?</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="member_since">Member since %s</string>
+    <string name="total_orders">%d Orders</string>
+    <string name="edit">Edit</string>
+    <string name="save">Save</string>
+    <string name="save_changes">Save Changes</string>
+    
+    <!-- Edit Profile Screen -->
+    <string name="change_profile_photo">Change Profile Photo</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email_cannot_be_changed">Email address cannot be changed</string>
+    <string name="change_password">Change Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="leave_blank_to_keep_current_password">Leave blank to keep current password</string>
+    
+    <!-- Cart Screen -->
+    <string name="delete_item">Delete Item</string>
+    <string name="cart_empty">Your Cart is Empty</string>
+    <string name="cart_empty_desc">Add items to get started</string>
+    <string name="shop_now">Shop Now</string>
+    <string name="shopping_cart">Shopping Cart</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="shipping">Shipping</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="item_removed">Item removed from cart</string>
+    <string name="cart_updated">Cart updated</string>
+</resources>

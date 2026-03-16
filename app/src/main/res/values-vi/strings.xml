@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ecommecer-project</string>
+    
+    <!-- Màn hình Đăng nhập -->
+    <string name="login_title">Chào mừng trở lại</string>
+    <string name="login_subtitle">Đăng nhập vào tài khoản của bạn</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="login">Đăng nhập</string>
+    <string name="or">HOẶC</string>
+    <string name="dont_have_account">Chưa có tài khoản?</string>
+    <string name="register">Đăng ký</string>
+    
+    <!-- Màn hình Đăng ký -->
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="register_subtitle">Đăng ký để bắt đầu</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="phone">Số điện thoại</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="already_have_account">Đã có tài khoản?</string>
+    
+    <!-- Thông báo xác thực -->
+    <string name="error_empty_email">Email là bắt buộc</string>
+    <string name="error_invalid_email">Email không hợp lệ</string>
+    <string name="error_empty_password">Mật khẩu là bắt buộc</string>
+    <string name="error_invalid_password">Mật khẩu phải có ít nhất 6 ký tự</string>
+    <string name="error_empty_name">Tên là bắt buộc</string>
+    <string name="error_password_mismatch">Mật khẩu không khớp</string>
+    
+    <!-- Thông báo thành công -->
+    <string name="login_success">Đăng nhập thành công</string>
+    <string name="register_success">Đăng ký thành công</string>
+    
+    <!-- Thông báo lỗi -->
+    <string name="login_failed">Đăng nhập thất bại. Vui lòng kiểm tra thông tin đăng nhập</string>
+    <string name="network_error">Lỗi mạng. Vui lòng kiểm tra kết nối</string>
+    <string name="server_error">Lỗi máy chủ. Vui lòng thử lại sau</string>
+
+    <!-- Màn hình chính LUXE -->
+    <string name="luxe_brand">LUXE</string>
+    <string name="hero_title">Thu/Đông 2024</string>
+    <string name="hero_subtitle">Xa hoa bền vững</string>
+    <string name="hero_description">Khám phá bộ sưu tập được chọn lọc của chúng tôi, được tạo ra với sự chăm sóc dành cho người tiêu dùng hiện đại có ý thức.</string>
+    <string name="btn_shop_collection">Mua sắm bộ sưu tập</string>
+    
+    <!-- Danh mục -->
+    <string name="categories_title">Mua sắm theo danh mục</string>
+    <string name="category_new">Mới</string>
+    <string name="category_dresses">Váy</string>
+    <string name="category_outerwear">Áo ngoài</string>
+    <string name="category_shoes">Giày</string>
+    <string name="category_bags">Túi</string>
+    
+    <!-- Sản phẩm -->
+    <string name="trending_now">Xu hướng hiện nay</string>
+    <string name="view_all">Xem tất cả</string>
+    
+    <!-- Bài viết -->
+    <string name="editorial_title">Nghệ thuật thời trang bền vững</string>
+    <string name="editorial_description">Khám phá cam kết của chúng tôi về thủ công bền vững và thiết kế vượt thời gian trong bài viết tạp chí mới nhất.</string>
+    <string name="read_story">Đọc câu chuyện</string>
+    
+    <!-- Navigation dưới cùng -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_search">Tìm kiếm</string>
+    <string name="nav_collections">Bộ sưu tập</string>
+    <string name="nav_profile">Hồ sơ</string>
+    
+    <!-- Mô tả nội dung -->
+    <string name="menu">Menu</string>
+    <string name="shopping_bag">Giỏ hàng</string>
+    <string name="hero_image_desc">Hình ảnh banner hero</string>
+    <string name="category_image">Hình ảnh danh mục</string>
+    <string name="product_image">Hình ảnh sản phẩm</string>
+    <string name="add_to_favorites">Thêm vào yêu thích</string>
+    <string name="arrow_forward">Mũi tên tiếp theo</string>
+    
+    <!-- Nhãn giao diện -->
+    <string name="app_name_luxe">LUXE</string>
+    <string name="new_season_2024">Mùa mới 2024</string>
+    <string name="shop_collection">Mua sắm bộ sưu tập</string>
+    <string name="sustainable_luxury">Xa hoa bền vững</string>
+    <string name="sustainable_desc">Sự thanh lịch vượt thời gian gặp gỡ thủ công có ý thức</string>
+    <string name="read_the_story">Đọc câu chuyện</string>
+    <string name="category_name">Danh mục</string>
+    <string name="product_brand">Thương hiệu</string>
+    <string name="product_name">Tên sản phẩm</string>
+    <string name="product_price">$0.00</string>
+    
+    <!-- Điều hướng -->
+    <string name="home">Trang chủ</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="collections">Bộ sưu tập</string>
+    <string name="favorites">Yêu thích</string>
+    <string name="profile">Hồ sơ</string>
+    <string name="back">Quay lại</string>
+    
+    <!-- Màn hình tìm kiếm -->
+    <string name="search_hint">Tìm kiếm sản phẩm...</string>
+    <string name="clear_search">Xóa tìm kiếm</string>
+    <string name="recent_searches">Tìm kiếm gần đây</string>
+    <string name="popular_searches">Tìm kiếm phổ biến</string>
+    <string name="clear_all">Xóa tất cả</string>
+    <string name="no_results">Không tìm thấy kết quả</string>
+    <string name="no_results_desc">Hãy thử tìm kiếm với các từ khóa khác</string>
+    <string name="results_found">Tìm thấy %d kết quả</string>
+    
+    <!-- Màn hình bộ sưu tập -->
+    <string name="collections_title">Bộ sưu tập</string>
+    <string name="collection_image">Hình ảnh bộ sưu tập</string>
+    <string name="products_count">%d Sản phẩm</string>
+    <string name="summer_collections">Bộ sưu tập hè</string>
+    <string name="winter_essentials">Những điều cần thiết mùa đông</string>
+    <string name="spring_arrivals">Hàng mới xuân</string>
+    <string name="autumn_trends">Xu hướng mùa thu</string>
+    <string name="premium_selection">Lựa chọn cao cấp</string>
+    <string name="best_sellers">Bán chạy nhất</string>
+    
+    <!-- Danh mục lọc -->
+    <string name="filter">Lọc</string>
+    <string name="tops">Áo</string>
+    <string name="bottoms">Quần</string>
+    <string name="dresses">Váy</string>
+    <string name="accessories">Phụ kiện</string>
+    
+    <!-- Màn hình hồ sơ -->
+    <string name="my_profile">Hồ sơ của tôi</string>
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="account_info">Thông tin tài khoản</string>
+    <string name="orders">Đơn hàng</string>
+    <string name="my_orders">Đơn hàng của tôi</string>
+    <string name="addresses">Địa chỉ</string>
+    <string name="my_addresses">Địa chỉ của tôi</string>
+    <string name="payment_methods">Phương thức thanh toán</string>
+    <string name="settings">Cài đặt</string>
+    <string name="notifications">Thông báo</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="help_support">Trợ giúp &amp; Hỗ trợ</string>
+    <string name="about">Giới thiệu</string>
+    <string name="terms_conditions">Điều khoản &amp; Điều kiện</string>
+    <string name="privacy_policy">Chính sách bảo mật</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="logout_message">Bạn có chắc chắn muốn đăng xuất?</string>
+    <string name="cancel">Hủy</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="member_since">Thành viên từ %s</string>
+    <string name="total_orders">%d Đơn hàng</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="save">Lưu</string>
+    <string name="save_changes">Lưu thay đổi</string>
+    
+    <!-- Màn hình chỉnh sửa hồ sơ -->
+    <string name="change_profile_photo">Thay đổi ảnh hồ sơ</string>
+    <string name="personal_information">Thông tin cá nhân</string>
+    <string name="phone_number">Số điện thoại</string>
+    <string name="email_cannot_be_changed">Địa chỉ email không thể thay đổi</string>
+    <string name="change_password">Đổi mật khẩu</string>
+    <string name="current_password">Mật khẩu hiện tại</string>
+    <string name="new_password">Mật khẩu mới</string>
+    <string name="confirm_new_password">Xác nhận mật khẩu mới</string>
+    <string name="leave_blank_to_keep_current_password">Để trống để giữ mật khẩu hiện tại</string>
+    
+    <!-- Màn hình giỏ hàng -->
+    <string name="delete_item">Xóa mục</string>
+    <string name="cart_empty">Giỏ hàng của bạn trống</string>
+    <string name="cart_empty_desc">Thêm mục để bắt đầu</string>
+    <string name="shop_now">Mua sắm ngay</string>
+    <string name="shopping_cart">Giỏ hàng</string>
+    <string name="subtotal">Tổng phụ</string>
+    <string name="shipping">Giao hàng</string>
+    <string name="total">Tổng cộng</string>
+    <string name="proceed_to_checkout">Tiếp tục thanh toán</string>
+    <string name="item_removed">Mục đã được xóa khỏi giỏ hàng</string>
+    <string name="cart_updated">Giỏ hàng đã cập nhật</string>
+</resources>

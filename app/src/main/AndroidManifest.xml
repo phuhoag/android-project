@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet Permission -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Ecommecerproject"
+        android:usesCleartextTraffic="true">
+        
+        <!-- Login Activity (Launcher) -->
+        <activity
+            android:name=".view.login.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Main Activity (Home) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        
+        <!-- API Test Activity -->
+        <activity
+            android:name=".view.test.ApiTestActivity"
+            android:exported="false"
+            android:label="API Test Console" />
+        
+        <!-- LUXE Home Activity -->
+        <activity
+            android:name=".view.home.HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Search Activity -->
+        <activity
+            android:name=".view.search.SearchActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+        
+        <!-- Register Activity -->
+        <activity
+            android:name=".view.register.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Collections Activity -->
+        <activity
+            android:name=".view.collections.CollectionsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Collection Detail Activity -->
+        <activity
+            android:name=".view.collections.CollectionDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Product Detail Activity -->
+        <activity
+            android:name=".view.product.ProductDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Favorites Activity -->
+        <activity
+            android:name=".view.favorites.FavoritesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Profile Activity -->
+        <activity
+            android:name=".view.profile.ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Edit Profile Activity -->
+        <activity
+            android:name=".view.profile.EditProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Cart Activity -->
+        <activity
+            android:name=".view.cart.CartActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+        
+        <!-- Checkout Activity -->
+        <activity
+            android:name=".view.cart.CheckoutActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ecommecerproject" />
+    </application>
+
+</manifest>
